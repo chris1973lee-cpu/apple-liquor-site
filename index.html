@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Apple Liquor Store | Canutillo, TX | Order Online for Pickup</title>
+<meta name="description" content="Apple Liquor Store in Canutillo, TX. Holiday gifts, spirits, wine and beer. Order online and pick up in store. Open Monday to Saturday, 10 AM to 9 PM.">
+<link rel="canonical" href="https://appleliquorsllc.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#8a1820">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Apple Liquor Store">
+<meta property="og:title" content="Apple Liquor Store | Holiday gifts, ready for pickup">
+<meta property="og:description" content="Order spirits, wine and beer online and pick up in store in Canutillo, TX. Open Mon–Sat, 10 AM–9 PM.">
+<meta property="og:url" content="https://appleliquorsllc.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LiquorStore",
+  "name": "Apple Liquor Store",
+  "legalName": "Apple Liquor Store LLC",
+  "url": "https://appleliquorsllc.com/",
+  "telephone": "+1-915-243-4064",
+  "email": "aclee@appleliquorsllc.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "6761 Doniphan Dr, Ste I",
+    "addressLocality": "Canutillo",
+    "addressRegion": "TX",
+    "postalCode": "79835",
+    "addressCountry": "US"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
+    "opens": "10:00",
+    "closes": "21:00"
+  }],
+  "potentialAction": {
+    "@type": "OrderAction",
+    "target": "https://apple-liquor-store.cloveronline.com/",
+    "deliveryMethod": "http://purl.org/goodrelations/v1#DeliveryModePickUp"
+  }
+}
+</script>
+<style>
+  :root {
+    --red: #b3202a;
+    --red-dark: #8a1820;
+    --ink: #1d1b1a;
+    --muted: #5e5955;
+    --paper: #fbf7f2;
+    --card: #ffffff;
+    --line: #e7dfd5;
+    --gold: #c99a3b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.5;
+  }
+  a { color: var(--red); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 20px; }
+
+  /* Header */
+  header { background: var(--card); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; }
+  header .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: .02em; text-decoration: none; color: var(--ink); }
+  .brand-mark { width: 34px; height: 34px; }
+  nav a { margin-left: 18px; text-decoration: none; color: var(--ink); font-weight: 600; font-size: .95rem; }
+  nav a:hover { color: var(--red); }
+  @media (max-width: 820px) { nav a:not(.btn) { display: none; } }
+
+  .btn {
+    display: inline-block; background: var(--red); color: #fff !important; text-decoration: none;
+    padding: 12px 22px; border-radius: 8px; font-weight: 700; border: 0; cursor: pointer; font-size: 1rem;
+  }
+  .btn:hover { background: var(--red-dark); }
+  .btn.ghost { background: transparent; color: var(--ink) !important; border: 2px solid var(--ink); }
+  .btn.ghost:hover { background: var(--ink); color: #fff !important; }
+  nav .btn { padding: 8px 16px; }
+
+  /* Hero */
+  .hero { background: linear-gradient(135deg, #2a1012 0%, #5a1418 55%, #8a1820 100%); color: #fff; padding: 72px 0 80px; }
+  .hero .eyebrow { color: var(--gold); font-weight: 700; text-transform: uppercase; letter-spacing: .12em; font-size: .85rem; }
+  .hero h1 { font-size: clamp(2rem, 5vw, 3.3rem); line-height: 1.1; margin: 10px 0 16px; max-width: 18ch; }
+  .hero p { font-size: 1.15rem; max-width: 52ch; opacity: .92; margin: 0 0 28px; }
+  .hero .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+  .hero .btn.ghost { color: #fff !important; border-color: #fff; }
+  .hero .btn.ghost:hover { background: #fff; color: var(--ink) !important; }
+  .hero .note { margin-top: 18px; font-size: .9rem; opacity: .8; }
+
+  section { padding: 64px 0; }
+  h2 { font-size: 1.9rem; margin: 0 0 8px; }
+  .lead { color: var(--muted); margin: 0 0 32px; max-width: 60ch; }
+
+  /* Gift cards */
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 22px; display: flex; flex-direction: column; }
+  .card .icon { font-size: 1.8rem; }
+  .card h3 { margin: 10px 0 6px; font-size: 1.15rem; }
+  .card p { color: var(--muted); margin: 0 0 16px; flex: 1; }
+  .card a { font-weight: 700; text-decoration: none; }
+  .card a:hover { text-decoration: underline; }
+
+  /* How it works */
+  .steps { counter-reset: s; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+  .step { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 22px; }
+  .step::before { counter-increment: s; content: counter(s); display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: var(--red); color: #fff; font-weight: 800; }
+  .step h3 { margin: 12px 0 6px; }
+  .step p { margin: 0; color: var(--muted); }
+  .alt { background: #f3ece3; }
+
+  /* Visit */
+  .visit { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+  @media (max-width: 760px) { .visit { grid-template-columns: 1fr; } }
+  .hours { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  .hours td { padding: 10px 16px; border-bottom: 1px solid var(--line); }
+  .hours tr:last-child td { border-bottom: 0; }
+  .hours td:last-child { text-align: right; font-weight: 600; }
+  .hours tr.today td { background: #fff3f3; color: var(--red-dark); }
+  .status { display: inline-block; margin-bottom: 14px; padding: 6px 12px; border-radius: 999px; font-weight: 700; font-size: .9rem; }
+  .status.open { background: #e5f5e8; color: #1c6b2c; }
+  .status.closed { background: #f6e4e4; color: var(--red-dark); }
+  address { font-style: normal; font-size: 1.1rem; margin-bottom: 14px; }
+  .contact a { display: block; margin-bottom: 6px; font-weight: 600; }
+  .holiday-note { margin-top: 14px; font-size: .92rem; color: var(--muted); }
+
+  footer { background: var(--ink); color: #cfc8c0; padding: 36px 0; font-size: .9rem; }
+  footer a { color: #fff; }
+  footer .resp { font-weight: 700; color: #fff; margin-bottom: 8px; }
+
+  /* Age gate */
+  #age-gate { position: fixed; inset: 0; background: #1d0e0f; display: grid; place-items: center; z-index: 100; padding: 20px; }
+  #age-gate[hidden] { display: none; }
+  .gate-box { background: var(--card); border-radius: 14px; padding: 34px 28px; max-width: 420px; text-align: center; }
+  .gate-box h2 { margin: 12px 0 8px; }
+  .gate-box p { color: var(--muted); margin: 0 0 22px; }
+  .gate-box .actions { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  .gate-denied { display: none; color: var(--red-dark); font-weight: 600; margin-top: 18px; }
+  body.gated { overflow: hidden; }
+</style>
+</head>
+<body class="gated">
+
+<!-- Age gate: every visitor confirms 21+ before seeing the site. Remembered for 30 days on this device. -->
+<div id="age-gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+  <div class="gate-box">
+    <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" style="width:52px;height:52px"><use href="#apple"/></svg>
+    <h2 id="gate-title">Are you 21 or older?</h2>
+    <p>You must be of legal drinking age to visit Apple Liquor Store's website.</p>
+    <div class="actions">
+      <button class="btn" id="gate-yes">Yes, I'm 21+</button>
+      <button class="btn ghost" id="gate-no">No</button>
+    </div>
+    <p class="gate-denied" id="gate-denied">Sorry, you must be 21 or older to enter this site.</p>
+  </div>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="apple" viewBox="0 0 40 40">
+    <path d="M20 12c-2-3-6-4-9-2-4 3-4 10-1 16 2 4 5 8 8 8 1 0 2-1 2-1s1 1 2 1c3 0 6-4 8-8 3-6 3-13-1-16-3-2-7-1-9 2z" fill="#b3202a"/>
+    <path d="M20 12c0-4 2-7 5-8" stroke="#5a3a1a" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M21 9c3-2 7-1 8 1-3 2-6 1-8-1z" fill="#3d8b3d"/>
+  </symbol>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><svg class="brand-mark" aria-hidden="true"><use href="#apple"/></svg>APPLE LIQUOR STORE</a>
+    <nav>
+      <a href="#gifts">Holiday Gifts</a>
+      <a href="#how">How Pickup Works</a>
+      <a href="#visit">Hours &amp; Location</a>
+      <a class="btn order-link" href="https://apple-liquor-store.cloveronline.com/">Order Online</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <div class="eyebrow">Holiday 2026 · Canutillo, TX</div>
+      <h1>Holiday gifts, ready when you pull up.</h1>
+      <p>Pick out spirits, wine and beer online, and we'll have your order bagged and waiting at the counter. Skip the aisles during the holiday rush.</p>
+      <div class="actions">
+        <a class="btn order-link" href="https://apple-liquor-store.cloveronline.com/">Shop &amp; order for pickup</a>
+        <a class="btn ghost" href="#visit">Hours &amp; directions</a>
+      </div>
+      <div class="note">Pickup only. Bring a valid photo ID; we check ID on every alcohol order.</div>
+    </div>
+  </section>
+
+  <section id="gifts">
+    <div class="wrap">
+      <h2>Gift ideas for everyone on your list</h2>
+      <p class="lead">Browse our full in-stock selection online. Not sure what to pick? Call us and we'll help you choose.</p>
+      <div class="grid">
+        <!-- EDIT: point each link at the matching Clover category once categories are set up. -->
+        <div class="card">
+          <div class="icon">🥃</div>
+          <h3>Whiskey &amp; Bourbon</h3>
+          <p>Bottles for the whiskey fan, from everyday sippers to special-occasion pours.</p>
+          <a class="order-link" href="https://apple-liquor-store.cloveronline.com/">Browse whiskey →</a>
+        </div>
+        <div class="card">
+          <div class="icon">🌵</div>
+          <h3>Tequila &amp; Mezcal</h3>
+          <p>Blanco, reposado and añejo for holiday get-togethers and gifts.</p>
+          <a class="order-link" href="https://apple-liquor-store.cloveronline.com/">Browse tequila →</a>
+        </div>
+        <div class="card">
+          <div class="icon">🍷</div>
+          <h3>Wine &amp; Bubbly</h3>
+          <p>Reds for dinner, and sparkling for the New Year's Eve toast.</p>
+          <a class="order-link" href="https://apple-liquor-store.cloveronline.com/">Browse wine →</a>
+        </div>
+        <div class="card">
+          <div class="icon">🍺</div>
+          <h3>Beer for the party</h3>
+          <p>Cases and packs for game day and family gatherings.</p>
+          <a class="order-link" href="https://apple-liquor-store.cloveronline.com/">Browse beer →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" class="alt">
+    <div class="wrap">
+      <h2>How pickup works</h2>
+      <p class="lead">Three steps, and you're in and out.</p>
+      <div class="steps">
+        <div class="step"><h3>Order online</h3><p>Choose your bottles on our online store and check out.</p></div>
+        <div class="step"><h3>We get it ready</h3><p>Our staff pulls and bags your order and lets you know when it's ready.</p></div>
+        <div class="step"><h3>Show ID &amp; pick up</h3><p>Come to the counter with a valid photo ID. The person picking up must be 21 or older.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap visit">
+      <div>
+        <h2>Hours</h2>
+        <span class="status" id="open-status" hidden></span>
+        <table class="hours" id="hours">
+          <tr data-day="1"><td>Monday</td><td>10:00 AM – 9:00 PM</td></tr>
+          <tr data-day="2"><td>Tuesday</td><td>10:00 AM – 9:00 PM</td></tr>
+          <tr data-day="3"><td>Wednesday</td><td>10:00 AM – 9:00 PM</td></tr>
+          <tr data-day="4"><td>Thursday</td><td>10:00 AM – 9:00 PM</td></tr>
+          <tr data-day="5"><td>Friday</td><td>10:00 AM – 9:00 PM</td></tr>
+          <tr data-day="6"><td>Saturday</td><td>10:00 AM – 9:00 PM</td></tr>
+          <tr data-day="0"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+        <p class="holiday-note">Hours are Mountain Time. Closed on Christmas Day (Fri, Dec 25) and New Year's Day (Fri, Jan 1). Stock up early!</p>
+      </div>
+      <div>
+        <h2>Visit us</h2>
+        <address>
+          Apple Liquor Store LLC<br>
+          6761 Doniphan Dr, Ste I<br>
+          Canutillo, TX 79835
+        </address>
+        <div class="contact">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=6761+Doniphan+Dr+Ste+I+Canutillo+TX+79835">Get directions →</a>
+          <a href="tel:+19152434064">Call (915) 243-4064</a>
+          <a href="mailto:aclee@appleliquorsllc.com">aclee@appleliquorsllc.com</a>
+        </div>
+        <p style="margin-top:22px"><a class="btn order-link" href="https://apple-liquor-store.cloveronline.com/">Order online for pickup</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="resp">Please drink responsibly. Don't drink and drive.</div>
+    <p>You must be 21 or older to purchase alcohol. Valid photo ID required at pickup. We do not sell to intoxicated persons.</p>
+    <p>© 2026 Apple Liquor Store LLC · 6761 Doniphan Dr, Ste I, Canutillo, TX 79835 · <a href="tel:+19152434064">(915) 243-4064</a> · <a href="privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script>
+  // ---- Age gate ----
+  (function () {
+    var KEY = 'alc_age_ok';
+    var gate = document.getElementById('age-gate');
+    var ok = false;
+    try {
+      var t = parseInt(localStorage.getItem(KEY) || '0', 10);
+      ok = t && (Date.now() - t) < 30 * 24 * 3600 * 1000;
+    } catch (e) {}
+    function unlock() { gate.hidden = true; document.body.classList.remove('gated'); }
+    if (ok) unlock();
+    document.getElementById('gate-yes').addEventListener('click', function () {
+      try { localStorage.setItem(KEY, String(Date.now())); } catch (e) {}
+      unlock();
+    });
+    document.getElementById('gate-no').addEventListener('click', function () {
+      document.getElementById('gate-denied').style.display = 'block';
+    });
+  })();
+
+  // ---- Tag Clover links so Clover/analytics can tell this site sent the visit ----
+  document.querySelectorAll('a.order-link').forEach(function (a) {
+    var u = new URL(a.href);
+    u.searchParams.set('utm_source', 'appleliquorsllc.com');
+    u.searchParams.set('utm_medium', 'website');
+    u.searchParams.set('utm_campaign', 'holiday-2026');
+    a.href = u.toString();
+  });
+
+  // ---- Open / closed now, in store time (America/Denver = Mountain Time) ----
+  (function () {
+    var parts = new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/Denver', weekday: 'short', hour: 'numeric', minute: 'numeric', hour12: false,
+      month: 'numeric', day: 'numeric'
+    }).formatToParts(new Date());
+    var get = function (t) { var p = parts.find(function (x) { return x.type === t; }); return p ? p.value : ''; };
+    var dayIdx = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].indexOf(get('weekday'));
+    var mins = (parseInt(get('hour'), 10) % 24) * 60 + parseInt(get('minute'), 10);
+    var md = get('month') + '/' + get('day');
+    var holiday = (md === '12/25' || md === '1/1');
+    var row = document.querySelector('#hours tr[data-day="' + dayIdx + '"]');
+    if (row) row.classList.add('today');
+    var open = !holiday && dayIdx >= 1 && dayIdx <= 6 && mins >= 600 && mins < 1260;
+    var el = document.getElementById('open-status');
+    el.textContent = open ? 'Open now · until 9:00 PM' : (holiday ? 'Closed today for the holiday' : 'Closed now · opens 10:00 AM' + (dayIdx === 6 && mins >= 1260 || dayIdx === 0 ? ' Monday' : ''));
+    el.className = 'status ' + (open ? 'open' : 'closed');
+    el.hidden = false;
+  })();
+</script>
+</body>
+</html>
